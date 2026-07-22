@@ -1,9 +1,8 @@
-<h1 align="center">Randall P. LaPoint, Jr.</h1>
-
-<p align="center">
-  <em>Mathematician, 15-year educator, solo builder.<br/>
-  I write the software my own classroom runs on — and the governance layer that keeps six repos coherent while I do it.</em>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img src="assets/header-dark.svg" alt="Randall P. LaPoint, Jr. — Mathematician, 15-year educator, solo builder. I build the software my own classroom runs on." width="100%">
+</picture>
 
 <p align="center">
   <a href="https://randalllapointjr.dev">Portfolio</a> ·
@@ -31,6 +30,12 @@ Three things are live in my head at once, and the system exists so none of them 
 ## System architecture
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{
+  'primaryColor':'#1a1612','primaryTextColor':'#ede8e0','primaryBorderColor':'#d4962a',
+  'lineColor':'#8a6018','secondaryColor':'#232018','tertiaryColor':'#232018',
+  'clusterBkg':'#141110','clusterBorder':'#3a332a','edgeLabelBackground':'#232018',
+  'fontFamily':'ui-monospace, SFMono-Regular, Consolas, monospace','fontSize':'14px'
+}}}%%
 graph TB
     S["<b>steel</b> — governance hub<br/>canonical facts · sync registry<br/>drift-check · sprint docs · agent skills"]
 
@@ -99,6 +104,20 @@ The honest origin story: an earlier repo tried to solve this with a CrewAI multi
 
 ---
 
+## Two design systems, deliberately not unified
+
+The clearest example of that Tier 3 rule. These two systems share an operator and nothing else — different audiences, different rooms, different jobs:
+
+<img src="assets/design-systems.svg" alt="Two design systems side by side. Portfolio: amber #d4962a on warm near-black #1a1612, Fraunces and DM Sans. Creative-lab: phosphor green #7cc87c and warm amber #f5a623 on Eurorack panel #1e1d1c, Inter Tight and JetBrains Mono. Declared Tier 3 in the sync registry — intentionally never unified." width="100%">
+
+**portfolio** is a door — a professional serif system that has to work on a business card and a recruiter's monitor. **creative-lab** is an instrument — Eurorack panel detailing, phosphor green for interaction, amber reserved exclusively for *earned* reveals, because a student needs to feel the difference between a control and a reward.
+
+Tokens are single-sourced per system: portfolio's `tokens.ts` emits both CSS `oklch()` and Three.js hex from one object, so a 3D scene and a stylesheet can never disagree about what amber is.
+
+Unifying the two would be drift, not cleanup. The sync registry says so explicitly, which is the part I'd want a design reviewer to notice — a system that can only express "these should match" will eventually flatten everything it touches.
+
+---
+
 ## Shipping now
 
 | Repo | What it is | Stack | |
@@ -119,6 +138,10 @@ The honest origin story: an earlier repo tried to solve this with a CrewAI multi
 
 Two years, seventeen repos, three eras. I dug through all of them and wrote it up, because a portfolio you can't explain is just a pile.
 
+<details>
+<summary><b>The full arc, and the five patterns it produced</b></summary>
+<br/>
+
 ```
 Era I   · 2025    AI for teachers, aimed at a market      → EdCoach AI, SpedSync
 Era II  · 2025-26 AI for teachers, aimed at a community   → Pelican AI (Louisiana educators)
@@ -136,6 +159,8 @@ Nothing is orphaned. Every closed repo's best pattern got named, harvested, and 
 - **Heuristic before LLM.** If a regex answers it, the model never gets called.
 
 The full dig lives in [steel](https://github.com/Lokie-ree/steel) — one dossier per repo under `archaeology/`, the narrative arc in `wiki/journey.md`, the harvested patterns in `wiki/patterns.md`.
+
+</details>
 
 ---
 

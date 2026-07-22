@@ -1,178 +1,161 @@
-<!-- BANNER -->
+<h1 align="center">Randall P. LaPoint, Jr.</h1>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B00,100:0f766e&height=200&section=header&text=Randall%20LaPoint,%20Jr.&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Interactive%20Learning%20Designer%20%2F%2F%20Full-Stack%20Builder&descSize=18&descAlignY=58" alt="Randall LaPoint, Jr." />
+  <em>Mathematician, 15-year educator, solo builder.<br/>
+  I write the software my own classroom runs on — and the governance layer that keeps six repos coherent while I do it.</em>
 </p>
 
-<!-- ANIMATED TAGLINE -->
 <p align="center">
-  <a href="https://creative-lab-five.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=800&color=FF6B00&center=true&vCenter=true&width=620&lines=I+build+interactive+experiences+for+hard+ideas;WebGL+%2F%2F+Real-time+full-stack+%2F%2F+RAG+%2F%2F+Agentic+tooling;Everything+ships.+Real+users.+One+deadline." alt="tagline" />
-  </a>
-</p>
-
-<!-- QUICK LINKS -->
-<p align="center">
-  <a href="https://creative-lab-five.vercel.app/"><img src="https://img.shields.io/badge/Creative_Lab-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Creative Lab" /></a>
-  <a href="http://pelicanai.org"><img src="https://img.shields.io/badge/Pelican_AI-FF6B00?style=for-the-badge&logo=convex&logoColor=white" alt="Pelican AI" /></a>
-  <a href="https://www.linkedin.com/in/lapointwebdev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:rplapointjr@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://randalllapointjr.dev">Portfolio</a> ·
+  <a href="https://github.com/Lokie-ree/steel">Steel</a> ·
+  <a href="https://www.linkedin.com/in/lapointwebdev/">LinkedIn</a> ·
+  <a href="mailto:rplapointjr@gmail.com">Email</a>
 </p>
 
 ---
 
-I'm a mathematician and 15-year educator who now ships **production interactive software, end-to-end** — WebGL/3D learning environments, real-time full-stack apps, RAG-backed AI tooling, and the agentic system that keeps it all coherent. Everything here is **deployed, used by real people every week, and converging on one stage: ISTE LIVE 2026.**
+Most of my repos are education software. The part worth your time is the **architecture**: how one person ships six live surfaces, on a school-year deadline, without a monorepo, without a team, and without the whole thing drifting apart.
 
-The domain is education. The interesting part is the engineering: rendering 3D geometry that responds to a learner in real time, keeping an LLM grounded in a strict standards corpus, and orchestrating four repos solo against a hard deadline without a monorepo.
+The answer is a hub called **Steel** — a markdown vault that every AI coding session reads before it touches a line of code. It holds canonical facts, a registry of the fields that must stay aligned across repos, and a PowerShell drift checker that fails loudly when they don't. It is the reason I can leave a repo for three weeks and come back oriented in ninety seconds.
 
----
+Three things are live in my head at once, and the system exists so none of them get dropped:
 
-## 🛠️ Stack
-
-**Languages**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**Frontend & 3D / Motion**
-
-![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![R3F](https://img.shields.io/badge/React_Three_Fiber-black?style=flat-square&logo=react&logoColor=61DAFB)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
-
-**Backend & AI**
-
-![Convex](https://img.shields.io/badge/Convex-FF6B00?style=flat-square&logo=convex&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router_v7-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_+_RAG-412991?style=flat-square&logo=openai&logoColor=white)
-![Better Auth](https://img.shields.io/badge/Better_Auth-000000?style=flat-square&logo=auth0&logoColor=white)
-
-**Tooling**
-
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
-![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![pnpm](https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white)
+| Facet | What it means | Where it lives |
+|---|---|---|
+| **Build for the room** | Production software for the six courses I teach in 2026–27. Real students, first day of school, no beta label. | `course-lab`, `creative-lab` |
+| **Support educators using AI** | Tooling that coaches a human's *use* of AI rather than doing the work for them. | `project-studio-coach`, the absorbed Pelican spine |
+| **Build the system itself** | Cross-repo governance, drift detection, agent context bundles, spec→plan→verdict workflow. | `steel` |
 
 ---
 
-## 🗺️ System architecture
-
-Two product arcs, one shared brain. **Steel** (an agentic-OS vault) holds canonical facts and keeps the Creative Lab spokes in sync; the educator arc evolved through archived experiments into the live product.
+## System architecture
 
 ```mermaid
 graph TB
-    S["⚙️ Steel · Agentic OS Hub<br/>canonical facts · sync registry · sprints"]
+    S["<b>steel</b> — governance hub<br/>canonical facts · sync registry<br/>drift-check · sprint docs · agent skills"]
 
-    subgraph A1["Arc I · Students — discovery-first math"]
-        CL["Creative Lab<br/>R3F · GSAP"]
-        I26["ISTE-26<br/>lab guides"]
-        CLD["Creative Lab Demos<br/>RR7 · SSR · Docker"]
-        PF["Portfolio<br/>R3F · tokens"]
+    subgraph PROD["Production — the 2026-27 room"]
+        CL["<b>course-lab</b> · LIVE<br/>29 units · plain JSX/SVG<br/>telemetry spine"]
+        CRL["<b>creative-lab</b> · LIVE<br/>R3F · GSAP<br/>spatial modules M1–M3"]
     end
 
-    subgraph A2["Arc II · Educators — AI for the classroom"]
-        PA["Pelican AI · LIVE<br/>Convex · RAG · agents"]
-        EC["EdCoach AI<br/>archived"]
-        SS["SpedSync<br/>PWA · Convex"]
+    subgraph PUB["Public surfaces"]
+        PF["<b>portfolio</b> · LIVE<br/>the door"]
+        I26["<b>iste-26</b> · LIVE<br/>lab guides"]
+        CLD["<b>creative-lab-demos</b> · LIVE<br/>RR7 SSR · Docker"]
     end
 
-    S --> CL & I26 & CLD & PF
-    EC -.->|lessons| PA
-    SS -.->|lessons| PA
+    subgraph AI["Agentic tooling"]
+        PSC["<b>project-studio-coach</b><br/>Convex Agent · Workflow · RAG<br/>structural guardrails"]
+    end
 
-    style S fill:#1f2937,stroke:#FF6B00,stroke-width:3px,color:#fff
-    style PA fill:#0f766e,stroke:#FF6B00,stroke-width:2px,color:#fff
-    style CL fill:#0f766e,stroke:#0f766e,color:#fff
-    style I26 fill:#0f766e,stroke:#0f766e,color:#fff
-    style CLD fill:#0f766e,stroke:#0f766e,color:#fff
-    style PF fill:#0f766e,stroke:#0f766e,color:#fff
-    style EC fill:#374151,stroke:#6b7280,color:#cbd5e1
-    style SS fill:#374151,stroke:#6b7280,color:#cbd5e1
+    S -->|".hub context bundles<br/>+ Tier 1 drift checks"| PROD
+    S --> PUB
+    S --> PSC
+    CRL -->|"derivative surfaces"| I26
+    CRL --> PF
+
+    PEL["Pelican AI<br/>paused 2026-01 · spine absorbed"]
+    PEL -.->|"namespace-per-domain RAG<br/>metered-AI spine"| PSC
+
+    style S stroke-width:3px
 ```
 
+Six registered spokes, one hub. Dependency direction is enforced, not assumed: `creative-lab` is canonical for module content, `iste-26` and `portfolio` are derivative surfaces. `course-lab` carries a hard stack boundary — `three`, `@react-three/*`, and `gsap` are forbidden in its `package.json`. Spatial work lives in `creative-lab` or it doesn't get built. A Three.js dependency showing up in `course-lab` means the boundary leaked, and that's a stop-and-review event.
+
 ---
 
-## 🧪 Arc I — Interactive math, rendered in real time
+## Steel — the system behind the system
 
-> The engineering challenge: 3D geometry that responds to a learner mid-gesture, with formulas gated behind demonstrated understanding.
+Coordinating six repos solo is a real engineering problem, and the usual answer (monorepo, shared packages, a build orchestrator) is a tax I refuse to pay for a one-person team. Steel is the cheap answer that works.
 
-| Project | Engineering highlight | Stack | |
+**Document sync points; derive state.** That's the whole policy. Structure stays frozen and independent; only the fields a *user can see* — module names, standards strings, deploy URLs, the literal triangle coordinates a student manipulates — are declared as sync points. Change one, and every spoke listed in the registry gets fixed in the same session.
+
+```
+steel/
+  index.md              # read first, every session
+  sync-registry.md      # Tier 1 fields that must stay aligned (+ Tier 3: what NOT to sync)
+  projects/             # one card per spoke — paths, branch, agent entry point
+  wiki/                 # distilled canonical facts (names, coords, URLs, standards)
+  archaeology/          # one dossier per repo — the 17-repo dig, evidence layer
+  initiatives/          # forward direction; future sprints get cut from these
+  sprint/               # exactly one active window, with a session log
+  ops/
+    drift-check.ps1     # git preflight → bundle freshness → code conformance
+    build-context.ps1   # regenerates each spoke's .hub/ bundle from vault facts
+    lib/HubContext.psm1 # Pester-tested
+  .claude/skills/       # session-start · drift-check · build-context
+```
+
+The load-bearing pieces:
+
+- **Drift check as a build step.** `drift-check.ps1` greps the actual source of every spoke for the canonical strings and reports pass/fail per field. Today: 22 checks, 0 failures. It runs a git preflight first, because a drift verdict computed against a stale checkout is worse than no verdict — if a spoke is behind or dirty, the result is `UNVERIFIED`, not `PASS`.
+- **Context bundles, not copy-paste.** `build-context.ps1` compiles vault facts into a `.hub/` bundle inside each spoke, so an agent working in `course-lab` has the canonical facts locally without me pasting them into a prompt.
+- **Tier 3 is as important as Tier 1.** The registry explicitly names what must *never* be unified — two visual languages, two font stacks, deliberately duplicated philosophy docs. Most apparent drift is intentional. A sync system that can't express that becomes a machine for generating false alarms.
+- **Spec → plan → verdict.** Non-trivial work gets a written spec and an implementation plan before code, and closes with a ratified verdict in the decisions log. Rulings are dated and cited; when a decision gets re-litigated six weeks later, the answer already exists.
+- **One active sprint, and it's allowed to be empty.** Sprint docs carry a window and close on schedule. Between sprints the session brief says "between sprints" rather than resurrecting a dead priority stack — an anti-pattern I got burned by often enough to encode.
+
+The honest origin story: an earlier repo tried to solve this with a CrewAI multi-agent "AI co-founder" that would keep strategy grounded in the actual codebase. That crew never ran once. The need was real; the implementation was three orders of magnitude too heavy. Steel is the same idea in markdown and PowerShell, and it runs every single session.
+
+---
+
+## Shipping now
+
+| Repo | What it is | Stack | |
 |---|---|---|---|
-| **Creative Lab** | Flagship. Earned-reveal module engine; one reusable geometric fixture across the whole Grade 8 arc + Sinewaves + Vector Transformations. | `R3F` `GSAP` `Storybook` | [repo](https://github.com/Lokie-ree/creative-lab) · [live](https://creative-lab-five.vercel.app) |
-| **ISTE-26** | Dual-mode guides (teacher config + student log) driven by a shared standards model. | `Vite` `shadcn/ui` | [repo](https://github.com/Lokie-ree/iste-26) · [live](https://iste-26.vercel.app) |
-| **Creative Lab Demos** | Server-rendered demo host (Cross-Section Explorer); ships via Docker or Vercel. | `RR7 SSR` `Docker` | [repo](https://github.com/Lokie-ree/creative-lab-demos) · [live](https://creative-lab-demos.vercel.app) |
-| **Portfolio** | Live R3F module previews, GSAP scroll choreography, single-source design tokens mirrored to CSS `oklch()` + Three.js hex. | `R3F` `GSAP` | [repo](https://github.com/Lokie-ree/portfolio) · randalllapointjr.dev |
+| **course-lab** | Production module library for my six-course room (Math Essentials → dual-enrollment college algebra). 29 pedagogical units across three interaction families: Predict-Test-Reconcile, Bind-and-Justify, Assume-Fit-Reflect. Telemetry spine with a hardened localStorage sink — never-throws, in-memory fallback for cookie-blocked Chromebooks. | `React` `Vite` `Vitest` | [repo](https://github.com/Lokie-ree/course-lab) · [live](https://course-lab-two.vercel.app) |
+| **creative-lab** | Spatial math modules. Earned-reveal engine: formulas stay gated until the learner demonstrates the idea. One reusable geometric fixture across the whole arc. | `R3F` `GSAP` `Storybook` | [repo](https://github.com/Lokie-ree/creative-lab) · [live](https://creative-lab-five.vercel.app) |
+| **project-studio-coach** | AI coach that teaches students to scope an oversized idea into something finishable, then writes what it learned back into an archetype library. The coach *structurally cannot* reveal pre-written plans until the student's own plan exists — enforced at the query projection, not in the prompt. | `Convex` `RAG` `AI SDK` | [repo](https://github.com/Lokie-ree/project-studio-coach) |
+| **steel** | The hub. Obsidian vault + PowerShell ops + agent skills. | `Markdown` `PowerShell` `Pester` | [repo](https://github.com/Lokie-ree/steel) |
+| **portfolio** | The professional door. Live R3F previews, GSAP scroll choreography, design tokens single-sourced to CSS `oklch()` and Three.js hex. | `R3F` `GSAP` | [repo](https://github.com/Lokie-ree/portfolio) · [live](https://randalllapointjr.dev) |
+| **iste-26** | Dual-mode lab guides (teacher config + student log) off a shared standards model. Exhibited at ISTE LIVE 2026. Maintenance. | `Vite` `shadcn/ui` | [repo](https://github.com/Lokie-ree/iste-26) · [live](https://iste-26.vercel.app) |
+| **creative-lab-demos** | Server-rendered standalone demo host. Ships via Docker or Vercel. Maintenance. | `RR7 SSR` `Docker` | [repo](https://github.com/Lokie-ree/creative-lab-demos) · [live](https://creative-lab-demos.vercel.app) |
 
-**The reusable fixture:** a single scalene triangle `A(1,1) B(4,2) C(2,4)` is the invariant across every geometry module — the same object transformed three ways (rigid motions → dilations → Pythagorean), so learners deepen one mental model instead of context-switching. It's the same instinct as reusing a well-designed test fixture.
-
----
-
-## 🤖 Arc II — AI tooling for educators
-
-> The engineering challenge: keep an LLM useful *and* grounded in a strict, real corpus — no hallucinated standards.
-
-| Project | Engineering highlight | Stack | |
-|---|---|---|---|
-| **Pelican AI** | Live. Prompt coach with RAG over the Louisiana standards + rubric corpus; Convex agents + workflows, auto-save-on-copy, session management. | `Convex` `RAG` `OpenAI` | [repo](https://github.com/Lokie-ree/aida) · [live](http://pelicanai.org) |
-| **EdCoach AI** | Archived predecessor. 5-phase growth-loop platform; early experiment in multi-agent dev workflows. | `Next.js` `Convex` | [repo](https://github.com/Lokie-ree/edcoachai) |
-| **SpedSync** | Special-education management PWA on a real-time Convex backend. | `Convex` `PWA` | [repo](https://github.com/Lokie-ree/sped-sync) |
-
-EdCoach AI and SpedSync were the experiments. Each returned a lesson — *narrower scope, conversational over dashboard, domain-specific over generic* — that compounded into **Pelican AI**, the one teachers actually use.
+**Current build target:** a function-transformation explorer against `F-BF.B.3`. My 2026–27 assignment is Algebra II and Algebra III on a fixed online curriculum; the two courses share roughly twenty lessons. Build once, serve both preps. These builds are a supplemental agile layer on top of the district curriculum, never a replacement for it — a constraint that shapes the architecture more than any technical decision does.
 
 ---
 
-## ⚙️ Steel — the system behind the system
+## The lineage
 
-Coordinating four related repos solo, against a fixed conference date, is a real engineering problem. **[Steel](https://github.com/Lokie-ree/steel)** is the answer: an Obsidian-based agentic-OS hub that every AI session reads first. It holds the canonical facts (module names, coordinates, URLs, standards), a **sync registry** of cross-repo fields, and time-boxed **sprint docs**.
+Two years, seventeen repos, three eras. I dug through all of them and wrote it up, because a portfolio you can't explain is just a pile.
 
-**Drift policy:** freeze structure, document sync points, *no premature monorepo.* When a user-facing string changes, every affected spoke is updated in the same session. Shared packages get reconsidered only after the deadline ships.
+```
+Era I   · 2025    AI for teachers, aimed at a market      → EdCoach AI, SpedSync
+Era II  · 2025-26 AI for teachers, aimed at a community   → Pelican AI (Louisiana educators)
+Era III · 2026    Building with and for students          → the ISTE arc, then my own room
+```
 
----
+**The plot is audience narrowing.** Market → community → own room. Every pivot moved toward students actually in the building. The stack stabilized early — Convex shows up in March 2025 and never leaves — but the question of *who it was for* kept moving until it landed on the kids in front of me.
 
-## 🔬 Validation loop
+Nothing is orphaned. Every closed repo's best pattern got named, harvested, and pointed at something current:
 
-Built *with* users, not tested *on* them. The **IVLA STEM Club** meets twice weekly and hits every build as learners first — they're also learning the stack that produces it (React, Vite, R3F). The metric is **observable understanding, not survey scores**: it shows up in how they interact, not what they self-report. Continuous, in-the-loop user testing on a weekly cadence.
+- **Markdown-as-canonical** emerged independently in three separate repos before I recognized it as *the* house pattern. New corpora start as markdown plus a sync script, never DB-first.
+- **Structural guardrails beat prompt guardrails.** When pedagogy or safety depends on the model *not* having something, enforce it in the schema and the query projection. Instructions are advisory; a return validator is not.
+- **Metered-AI spine** — auth → quota → generate → log → cache. Built for a SaaS that never got users; now it's the prerequisite before any AI feature a student or colleague touches goes live.
+- **QA that blocks shipping gets deleted; QA that replays personas gets kept.** I learned that by deleting an E2E suite to unblock a deploy in 2025. Current builds ship with scripted persona playtests and committed transcripts.
+- **Heuristic before LLM.** If a regex answers it, the model never gets called.
 
----
-
-## 📊 GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Lokie-ree&show_icons=true&hide_border=true&theme=tokyonight&title_color=FF6B00&icon_color=FF6B00&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lokie-ree&layout=compact&hide_border=true&theme=tokyonight&title_color=FF6B00&langs_count=8" alt="Top languages" />
-</p>
-
----
-
-## 🧭 What's next (post-ISTE)
-
-**Project Studio** — a scoping engine that turns fuzzy student interests into a *finishable* plan. A knowledge-file-backed Gemini Gem runs a six-stage loop (Spark → Expand → Narrow → Shape → Checkpoint → Export); a companion web app generates a scoped plan — goal, out-of-scope boundaries, milestones, and a 48-hour **Milestone Zero** — then hands off to the Gem with a pre-filled prompt. The archetype library compounds into classroom-specific institutional memory.
-
-> The thesis again, one layer up: the hard thing isn't starting a creative project — it's *finishing* one. So I'm engineering "finishable" into the tooling.
+The full dig lives in [steel](https://github.com/Lokie-ree/steel) — one dossier per repo under `archaeology/`, the narrative arc in `wiki/journey.md`, the harvested patterns in `wiki/patterns.md`.
 
 ---
 
-## 🎓 Background
+## How I work
+
+Solo, but not unassisted. Most of these repos are built in a tight loop with AI agents, which is exactly *why* the governance layer exists — an agent with no canonical facts will confidently invent them, and six repos of confidently invented facts is a maintenance problem that arrives all at once. Steel is the fix: facts live in one place, drift is detected mechanically, and every session starts from the same brief.
+
+The validation loop is a real one. A twice-weekly STEM club hits builds as learners first — and they're learning the stack that produced them. The metric is observable understanding, not survey scores.
+
+---
+
+## Background
 
 **Education** — MS Mathematics (Nicholls State) · MEd Educational Leadership (American College of Education) · BS Mathematics (Nicholls State)
 
 **Teaching** — 15 years: algebra, geometry, advanced mathematics, K–6 STEM, mentoring, technology facilitation.
 
-**Now** — building the tools that scale what 15 years in the classroom taught me about how people actually learn.
-
----
+**Now** — building the tools that scale what those 15 years taught me about how people actually learn, and the system that keeps them from drifting apart.
 
 <p align="center">
-  <strong>📍 It all converges on ISTE LIVE 2026 · Orlando · June 28 – July 1.</strong>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:FF6B00&height=120&section=footer" alt="" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Lokie-ree&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lokie-ree&layout=compact&hide_border=true&langs_count=8" alt="Top languages" />
 </p>

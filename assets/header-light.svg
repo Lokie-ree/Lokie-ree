@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Randall P. LaPoint, Jr. — builds the software his classroom runs on">
+  <!-- Light-theme variant of header-dark.svg. Same layout, same tokens,
+       inverted for contrast: warm paper ground, amberDim #8a6018 accent
+       (the portfolio system's dim amber reads correctly on light). -->
+
+  <rect width="1200" height="280" fill="#faf6ef"/>
+  <rect x="0" y="0" width="1200" height="280" fill="none" stroke="#e4dbcc" stroke-width="2"/>
+
+  <rect x="0" y="0" width="5" height="280" fill="#8a6018"/>
+
+  <text x="64" y="112" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-size="54" font-weight="600" fill="#241c14">Randall P. LaPoint, Jr.</text>
+
+  <line x1="64" y1="140" x2="268" y2="140" stroke="#8a6018" stroke-width="3"/>
+
+  <text x="64" y="182" font-family="'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5c5145">Mathematician · 15-year educator · solo builder</text>
+
+  <text x="64" y="216" font-family="'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#8a6018">I build the software my own classroom runs on.</text>
+
+  <text x="64" y="248" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="13" fill="#867a6c">six repos · one governance hub · zero monorepo</text>
+
+  <!-- Triangle A(1,1) B(4,2) C(2,4) — grid unit 34px, origin (960, 214) -->
+  <g opacity="0.7">
+    <path d="M960 44 V214 M994 44 V214 M1028 44 V214 M1062 44 V214 M1096 44 V214 M1130 44 V214"
+          stroke="#e0d5c2" stroke-width="1"/>
+    <path d="M960 44 H1130 M960 78 H1130 M960 112 H1130 M960 146 H1130 M960 180 H1130 M960 214 H1130"
+          stroke="#e0d5c2" stroke-width="1"/>
+  </g>
+  <path d="M960 214 H1136 M960 214 V38" stroke="#c9bca6" stroke-width="1.5"/>
+
+  <path d="M994 180 L1096 146 L1028 78 Z" fill="#8a6018" fill-opacity="0.10"
+        stroke="#8a6018" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <circle cx="994" cy="180" r="4.5" fill="#8a6018"/>
+  <circle cx="1096" cy="146" r="4.5" fill="#8a6018"/>
+  <circle cx="1028" cy="78" r="4.5" fill="#8a6018"/>
+
+  <text x="960" y="240" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#867a6c">A(1,1) B(4,2) C(2,4)</text>
+</svg>
